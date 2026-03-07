@@ -9,7 +9,7 @@ export interface IMessage extends Document {
 
 const MessageSchema = new Schema<IMessage>(
   {
-    chat: { type: Schema.Types.ObjectId, ref: "Message", required: true },
+    chat: { type: Schema.Types.ObjectId, ref: "Chat", required: true },
     sender: { type: Schema.Types.ObjectId, ref: "User", required: true },
     text: { type: String, required: true },
   },

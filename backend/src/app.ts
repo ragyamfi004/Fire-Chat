@@ -13,9 +13,9 @@ app.get("/health", (req, res) => {
   res.json({ status: "ok", message: "server is running" });
 });
 
-app.use("api/auth", authRoutes);
-app.use("api/users", userRoutes);
-app.use("api/chats", chatRoutes);
-app.use("api/messages", messageRoutes);
+app.use("/api/auth", authRoutes);
+app.use("/api/users", userRoutes);
+app.use("/api/chats", chatRoutes);
+app.use("/api/messages", messageRoutes);
 
 export default app;
